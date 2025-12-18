@@ -1,0 +1,25 @@
+# Environment files (contains secrets)
+.env
+
+# AppDynamics agent downloads
+*.tar.bz2
+*.tar.gz
+appdynamics-php-agent*/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker volumes
+mongodb_data/
+
+# Logs
+*.log
+logs/
